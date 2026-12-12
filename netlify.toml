@@ -17,7 +17,10 @@
     Cross-Origin-Opener-Policy = "same-origin"
     # 'wasm-unsafe-eval' lets opencv.js compile its embedded WebAssembly; 'unsafe-eval' is needed because
     # Emscripten's embind generates small JS glue functions at runtime. Everything else is same-origin only.
-    Content-Security-Policy = "default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'unsafe-eval'; worker-src 'self'; img-src 'self' blob: data:; media-src 'self' blob:; style-src 'self'; connect-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'"
+    # Netlify injects a free-tier badge (/.netlify/scripts/hud) in a srcdoc iframe that inherits this policy: its one inline
+    # script is allowed by hash and its inline styles by 'unsafe-inline' (styles only; no inline scripts are allowed).
+    # OpenCV.js first tries to fetch its embedded WebAssembly from a data: URL, hence connect-src data:.
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'unsafe-eval' 'sha256-BkKP2XO6WOEc3kXOiLr2ZoY83hamalKjPY9xBcbXVuw='; worker-src 'self'; img-src 'self' blob: data:; media-src 'self' blob:; style-src 'self' 'unsafe-inline'; connect-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'"
 
 # ---------------------------------------------------------------- caching
 # opencv.js lives under a versioned folder (vendor/opencv/4.12.0/), so it can be cached "forever".
