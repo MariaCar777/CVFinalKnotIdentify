@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How KnotCheck works</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="topbar glass">
+    <a class="brand" href="./"><img src="favicon.svg" alt="" width="26" height="26"> KnotCheck</a>
+    <nav><a href="./">← Back to KnotCheck</a><a href="resources.html">Resources</a></nav>
+  </header>
+  <main class="page">
+    <h1>How it works</h1>
+    <p class="lede">KnotCheck runs entirely in your browser. There is no server and no upload. Three technologies make that possible, and each has one job.</p>
+
+    <div class="tech">
+      <div class="card"><h3>👁 OpenCV.js: the eyes</h3><p>OpenCV is the world's most used computer vision library. OpenCV.js is the same library packaged for web pages. It finds the rope's edges and outline, finds where the rope crosses itself (the knot), and runs the neural network that names the knot.</p></div>
+      <div class="card"><h3>⚙️ WebAssembly: the engine</h3><p>OpenCV is written in C++. It's compiled to WebAssembly, a compact format browsers run at close to native speed. It runs in a background thread (a Web Worker), so the page never freezes while it thinks.</p></div>
+      <div class="card"><h3>🗂 IndexedDB: the memory</h3><p>A database built into your browser. KnotCheck saves every identification (your photo, the result and the knot's name) in your practice log on this device. It's still there after you refresh.</p></div>
+    </div>
+
+    <h2>What happens when you choose a photo</h2>
+    <ol class="steps">
+      <li><strong>Hand-off.</strong> The page turns your photo into an image bitmap and passes it to the background worker. The page itself never runs OpenCV.</li>
+      <li><strong>Find the rope.</strong> OpenCV blurs the photo slightly, finds edges with the <em>Canny</em> detector, thickens them so each rope becomes one shape, and traces its outline with <em>findContours</em> (the blue line).</li>
+      <li><strong>Find the knot.</strong> Where a rope crosses itself, edges pile up. OpenCV averages the edge map over a sliding window (<em>boxFilter</em>) and takes the densest spot (<em>minMaxLoc</em>): that's the knot (the yellow box).</li>
+      <li><strong>Name the knot.</strong> The photo is shrunk to 144×96 pixels and fed to a small convolutional neural network with <em>cv.dnn</em>. It scores all 10 knots. KnotCheck also checks the mirror image and averages the two.</li>
+      <li><strong>Clean up.</strong> Every image OpenCV made lives in WebAssembly memory, which the browser does not clean up by itself, so the worker deletes each one as soon as it's done.</li>
+      <li><strong>Remember.</strong> The result is shown and saved to IndexedDB in one transaction.</li>
+    </ol>
+
+    <h2>The knot model</h2>
+    <p>The network was trained on the <a href="https://www.kaggle.com/josephcameron/10knots">10Knots dataset</a> by Joseph Cameron: 1,440 photos of 10 knots tied in climbing rope (CC BY-SA 4.0). It learned from 1,170 photos and was tested on 274 photos it had never seen. On those 274 test photos it names the knot correctly 98.2% of the time. All its photos were taken on a wooden table, so it works best on similar photos: one knot, the rope stretched out, a plain background.</p>
+
+    <h2>Important</h2>
+    <p class="safety"><strong>Learning aid only.</strong> KnotCheck can be wrong, and it can't tell whether a knot is tied or dressed correctly. Never use it as a safety check. Always partner-check and follow a qualified instructor.</p>
+
+    <h2>If the app gets stuck</h2>
+    <p>Click <strong>Reset app data</strong> at the bottom of the app. If the page is frozen: right-click → <strong>Inspect</strong> → <strong>Application</strong> → <strong>Storage</strong> → <strong>Clear site data</strong>, then reload. You can see your saved log under <strong>Application → IndexedDB → knotcheck</strong>.</p>
+  </main>
+</body>
+</html>

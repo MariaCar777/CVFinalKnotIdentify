@@ -1,0 +1,87 @@
+[
+ {
+  "name": "Loads OpenCV + model to Ready",
+  "pass": true,
+  "evidence": "1024 ms"
+ },
+ {
+  "name": "Sample \"Figure-8 Loop\" → Figure-8 Loop (96% confidence)",
+  "pass": true,
+  "evidence": "top3: Figure-8 Loop | Bowline Knot | Alpine Butterfly Knot; 1365 ms"
+ },
+ {
+  "name": "Page responsive while identifying \"Figure-8 Loop\"",
+  "pass": true,
+  "evidence": "83 frames in 1365 ms"
+ },
+ {
+  "name": "Sample \"Bowline\" → Bowline Knot (90% confidence)",
+  "pass": true,
+  "evidence": "top3: Bowline Knot | Slip Knot | Overhand Knot; 1337 ms"
+ },
+ {
+  "name": "Page responsive while identifying \"Bowline\"",
+  "pass": true,
+  "evidence": "81 frames in 1337 ms"
+ },
+ {
+  "name": "Sample \"Clove Hitch\" → Clove Hitch (92% confidence)",
+  "pass": true,
+  "evidence": "top3: Clove Hitch | Alpine Butterfly Knot | Overhand Knot; 1326 ms"
+ },
+ {
+  "name": "Page responsive while identifying \"Clove Hitch\"",
+  "pass": true,
+  "evidence": "81 frames in 1326 ms"
+ },
+ {
+  "name": "Sample \"Alpine Butterfly\" → Alpine Butterfly Knot (94% confidence)",
+  "pass": true,
+  "evidence": "top3: Alpine Butterfly Knot | Overhand Knot | Bowline Knot; 1322 ms"
+ },
+ {
+  "name": "Page responsive while identifying \"Alpine Butterfly\"",
+  "pass": true,
+  "evidence": "81 frames in 1322 ms"
+ },
+ {
+  "name": "Sample \"Flemish Bend\" → Flemish Bend (90% confidence)",
+  "pass": true,
+  "evidence": "top3: Flemish Bend | Clove Hitch | Alpine Butterfly Knot; 1331 ms"
+ },
+ {
+  "name": "Page responsive while identifying \"Flemish Bend\"",
+  "pass": true,
+  "evidence": "81 frames in 1331 ms"
+ },
+ {
+  "name": "Sample \"Reef Knot\" → Reef Knot (94% confidence)",
+  "pass": true,
+  "evidence": "top3: Reef Knot | Flemish Bend | Fisherman's Knot; 1349 ms"
+ },
+ {
+  "name": "Page responsive while identifying \"Reef Knot\"",
+  "pass": true,
+  "evidence": "82 frames in 1349 ms"
+ },
+ {
+  "name": "No Wasm heap growth over 20 identifications",
+  "pass": true,
+  "evidence": "134217728 → 134217728 bytes"
+ },
+ {
+  "name": "Practice log survives a reload (IndexedDB)",
+  "pass": true,
+  "evidence": "6 → 6"
+ },
+ {
+  "name": "Reset app data empties the log",
+  "pass": true,
+  "evidence": ""
+ },
+ {
+  "name": "No console errors",
+  "pass": true,
+  "evidence": ""
+ }
+]

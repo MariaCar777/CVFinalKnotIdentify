@@ -1,0 +1,152 @@
+{
+ "val_accuracy_tta": 0.9818,
+ "per_class": {
+  "Alpine Butterfly Knot": 0.871,
+  "Bowline Knot": 1.0,
+  "Clove Hitch": 1.0,
+  "Figure-8 Knot": 1.0,
+  "Figure-8 Loop": 1.0,
+  "Fisherman's Knot": 1.0,
+  "Flemish Bend": 1.0,
+  "Overhand Knot": 1.0,
+  "Reef Knot": 1.0,
+  "Slip Knot": 0.963
+ },
+ "confusion": [
+  [
+   27,
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1
+  ],
+  [
+   0,
+   27,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   27,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   27,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   27,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   27,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   27,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   27,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   27,
+   0
+  ],
+  [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   26
+  ]
+ ],
+ "classes": [
+  "Alpine Butterfly Knot",
+  "Bowline Knot",
+  "Clove Hitch",
+  "Figure-8 Knot",
+  "Figure-8 Loop",
+  "Fisherman's Knot",
+  "Flemish Bend",
+  "Overhand Knot",
+  "Reef Knot",
+  "Slip Knot"
+ ],
+ "epochs": 55,
+ "train_images": 1170,
+ "val_images": 274
+}

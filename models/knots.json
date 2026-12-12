@@ -1,0 +1,73 @@
+{
+  "_note": "Knot reference cards (owner: Rhea, climbing-safety-advisor). Learning aid only: never a substitute for a partner check or a qualified instructor.",
+  "Alpine Butterfly Knot": {
+    "short": "Alpine Butterfly",
+    "family": "Mid-line loop",
+    "usedFor": "Making a fixed loop in the middle of a rope that can be pulled in three directions, or isolating a damaged section of rope.",
+    "check": "The loop sits at right angles to the rope, and the two crossings in the center are symmetrical when it is dressed.",
+    "lifeSafety": true
+  },
+  "Bowline Knot": {
+    "short": "Bowline",
+    "family": "End loop",
+    "usedFor": "A fixed loop at the end of a rope, sometimes used to tie in. It can loosen when it is not loaded, so climbers back it up.",
+    "check": "The tail finishes inside the loop and is backed up with a stopper knot.",
+    "lifeSafety": true
+  },
+  "Clove Hitch": {
+    "short": "Clove Hitch",
+    "family": "Hitch",
+    "usedFor": "Attaching the rope to a carabiner or anchor point; easy to adjust without untying.",
+    "check": "Two wraps cross over each other, and the load strand sits next to the carabiner's spine.",
+    "lifeSafety": true
+  },
+  "Figure-8 Knot": {
+    "short": "Figure-8",
+    "family": "Stopper",
+    "usedFor": "A stopper knot at the end of a rope, and the first step of the figure-8 follow-through tie-in.",
+    "check": "It has a clear figure-8 shape with no extra twists.",
+    "lifeSafety": true
+  },
+  "Figure-8 Loop": {
+    "short": "Figure-8 Loop",
+    "family": "End loop",
+    "usedFor": "A strong fixed loop; the retraced version (figure-8 follow-through) is the standard way to tie into a harness.",
+    "check": "Five pairs of parallel strands, neatly dressed, with a tail at least a fist-length long.",
+    "lifeSafety": true
+  },
+  "Fisherman's Knot": {
+    "short": "Fisherman's Knot",
+    "family": "Bend (joins two ropes)",
+    "usedFor": "Joining two ropes or making a cord loop. Climbers use the double fisherman's (more wraps) for accessory loops such as prusiks.",
+    "check": "The two knots sit snug against each other, with tails left long.",
+    "lifeSafety": true
+  },
+  "Flemish Bend": {
+    "short": "Flemish Bend",
+    "family": "Bend (joins two ropes)",
+    "usedFor": "Joining two ropes securely. It's a figure-8 tied in one rope and retraced with the other.",
+    "check": "Parallel strands throughout with no crossings out of place, and long tails.",
+    "lifeSafety": true
+  },
+  "Overhand Knot": {
+    "short": "Overhand",
+    "family": "Stopper",
+    "usedFor": "The simplest stopper knot, used to back up other knots. Tied with two ropes together (flat overhand), it joins rappel ropes.",
+    "check": "Tight and dressed, with a long tail.",
+    "lifeSafety": false
+  },
+  "Reef Knot": {
+    "short": "Reef (Square) Knot",
+    "family": "Binding knot",
+    "usedFor": "Tying around bundles and finishing bandages. It is not used to join climbing ropes because it can slip or capsize.",
+    "check": "Both tails sit on the same side; tails on opposite sides make it a granny knot.",
+    "lifeSafety": false
+  },
+  "Slip Knot": {
+    "short": "Slip Knot",
+    "family": "Quick-release loop",
+    "usedFor": "A temporary loop or stopper that releases when the tail is pulled. It is not used in life-safety systems.",
+    "check": "Pulling the tail releases it, by design.",
+    "lifeSafety": false
+  }
+}
