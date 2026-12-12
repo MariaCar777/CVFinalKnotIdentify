@@ -1,6 +1,6 @@
 # KnotCheck: identify climbing knots in your browser
 
-**Live app:** https://YOUR-SITE.netlify.app  ·  CAI 2840C Computer Vision final project, Maria Carmona
+**Live app:** https://knotcheck-maria.netlify.app  ·  CAI 2840C Computer Vision final project, Maria Carmona
 
 Take a photo of a climbing knot and KnotCheck names it: one of 10 knots, from the Figure-8 Loop to the Alpine Butterfly. Everything runs in the browser. There is no server, no account and no upload.
 

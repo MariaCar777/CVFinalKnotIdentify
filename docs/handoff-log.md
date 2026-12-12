@@ -27,3 +27,5 @@ All hand-offs went through **Atlas (orchestrator)**; experts never handed work t
 | 19 | Kestrel → Atlas | Final model trained, packaged, parity re-checked | See `docs/06-dataset-and-model.md` and `models/metrics.json` |
 | 20 | Atlas → Vera | Final e2e run on the final model | See `tests/qa-results.json` |
 | 21 | Atlas → Lark | README with deploy steps and this summary | Accepted |
+| 22 | User → Atlas | Live on https://knotcheck-maria.netlify.app | Vera tested the live site in a real browser: Ready, Bowline sample 90% in 1.3 s, saved to the log; Netlify headers match `netlify.toml` |
+| 23 | Vera → Harbor (via Atlas) | **Bug (live only):** Chrome console shows OpenCV.js's first attempt to fetch its embedded WebAssembly from a `data:` URL blocked by `connect-src 'self'` (it then falls back and works) | Harbor added `data:` to `connect-src`; Forge reviewed: ACCEPT (data: URLs cannot reach any server) |

@@ -17,7 +17,7 @@
     Cross-Origin-Opener-Policy = "same-origin"
     # 'wasm-unsafe-eval' lets opencv.js compile its embedded WebAssembly; 'unsafe-eval' is needed because
     # Emscripten's embind generates small JS glue functions at runtime. Everything else is same-origin only.
-    Content-Security-Policy = "default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'unsafe-eval'; worker-src 'self'; img-src 'self' blob: data:; media-src 'self' blob:; style-src 'self'; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'"
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'unsafe-eval'; worker-src 'self'; img-src 'self' blob: data:; media-src 'self' blob:; style-src 'self'; connect-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'"
 
 # ---------------------------------------------------------------- caching
 # opencv.js lives under a versioned folder (vendor/opencv/4.12.0/), so it can be cached "forever".
